@@ -1,0 +1,1223 @@
+{
+  "costumes": [
+    {
+      "id": "TR-001",
+      "code": "TR-001",
+      "name": "Caporal Varón Tropa Clásico",
+      "category": "Varon-Tropa",
+      "description": "Conjunto tradicional de tropa, confeccionado con bordado dorado y acabados en cuero. Pensado para grupos numerosos que buscan uniformidad y elegancia en cada presentación.",
+      "rentalPrice": 180,
+      "deposit": 300,
+      "saleAvailable": true,
+      "salePrice": 1800,
+      "availableSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "pieceIds": [
+        "PIE-TR-001-01",
+        "PIE-TR-001-02",
+        "PIE-TR-001-03",
+        "PIE-TR-001-04",
+        "PIE-TR-001-05",
+        "PIE-TR-001-06"
+      ],
+      "images": [
+        {
+          "url": "capo1.png",
+          "alt": "Caporal Varón Tropa Clásico"
+        },
+        {
+          "url": "tr001-b.jpg",
+          "alt": "detalle bordado"
+        }
+      ],
+      "status": "Disponible",
+      "featured": true,
+      "rating": 4.8,
+      "totalRentals": 132
+    },
+    {
+      "id": "TR-002",
+      "code": "TR-002",
+      "name": "Caporal Varón Tropa Bordado Real",
+      "category": "Varon-Tropa",
+      "description": "Versión superior con bordado en hilo metálico y faja tejida a mano. Incluye cascabeles de sonido profundo, ideal para entradas principales.",
+      "rentalPrice": 220,
+      "deposit": 350,
+      "availableSizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "pieceIds": [
+        "PIE-TR-002-01",
+        "PIE-TR-002-02",
+        "PIE-TR-002-03",
+        "PIE-TR-002-04",
+        "PIE-TR-002-05",
+        "PIE-TR-002-06"
+      ],
+      "images": [
+        {
+          "url": "tr002-a.jpg",
+          "alt": "Caporal Varón Bordado Real"
+        }
+      ],
+      "status": "Disponible",
+      "rating": 4.9,
+      "totalRentals": 84
+    },
+    {
+      "id": "TR-003",
+      "code": "TR-003",
+      "name": "Macho Caporal Imperial",
+      "category": "Macho-Caporal",
+      "description": "Diseño imponente con hombreras altas y detalles dorados. El traje insignia de la comparsa, reservado para quienes lideran la entrada.",
+      "rentalPrice": 350,
+      "deposit": 500,
+      "saleAvailable": true,
+      "salePrice": 3200,
+      "availableSizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "pieceIds": [
+        "PIE-TR-003-01",
+        "PIE-TR-003-02",
+        "PIE-TR-003-03",
+        "PIE-TR-003-04",
+        "PIE-TR-003-05",
+        "PIE-TR-003-06"
+      ],
+      "images": [
+        {
+          "url": "capoimp.png",
+          "alt": "Macho Caporal Imperial"
+        }
+      ],
+      "status": "Reservado",
+      "featured": true,
+      "rating": 5,
+      "totalRentals": 47
+    },
+    {
+      "id": "TR-004",
+      "code": "TR-004",
+      "name": "Macho Caporal Real",
+      "category": "Macho-Caporal",
+      "description": "Versión de gala con capa corta bordada y botas altas. Un traje de exhibición para el bailarín principal del bloque.",
+      "rentalPrice": 380,
+      "deposit": 550,
+      "saleAvailable": true,
+      "salePrice": 3500,
+      "availableSizes": [
+        "L",
+        "XL"
+      ],
+      "pieceIds": [
+        "PIE-TR-004-01",
+        "PIE-TR-004-02",
+        "PIE-TR-004-03",
+        "PIE-TR-004-04",
+        "PIE-TR-004-05",
+        "PIE-TR-004-06"
+      ],
+      "images": [
+        {
+          "url": "capoimpreal.png",
+          "alt": "Macho Caporal Real"
+        }
+      ],
+      "status": "Disponible",
+      "rating": 4.7,
+      "totalRentals": 39
+    },
+    {
+      "id": "TR-005",
+      "code": "TR-005",
+      "name": "China Supay Elegance",
+      "category": "China-Supay",
+      "description": "Pollera amplia con bordado floral y blusa de encaje. Un conjunto femenino pensado para el movimiento y el brillo en escena.",
+      "rentalPrice": 200,
+      "deposit": 320,
+      "saleAvailable": true,
+      "salePrice": 1900,
+      "availableSizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "pieceIds": [
+        "PIE-TR-005-01",
+        "PIE-TR-005-02",
+        "PIE-TR-005-03",
+        "PIE-TR-005-04",
+        "PIE-TR-005-05",
+        "PIE-TR-005-06"
+      ],
+      "images": [
+        {
+          "url": "chinaeleg.png",
+          "alt": "China Supay Elegance"
+        }
+      ],
+      "status": "Disponible",
+      "featured": true,
+      "rating": 4.9,
+      "totalRentals": 156
+    },
+    {
+      "id": "TR-006",
+      "code": "TR-006",
+      "name": "China Supay Tradicional",
+      "category": "China-Supay",
+      "description": "Interpretación clásica en tonos vino y dorado, con enaguas de tul y pañuelo bordado a mano.",
+      "rentalPrice": 190,
+      "deposit": 300,
+      "availableSizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "pieceIds": [
+        "PIE-TR-006-01",
+        "PIE-TR-006-02",
+        "PIE-TR-006-03",
+        "PIE-TR-006-04",
+        "PIE-TR-006-05",
+        "PIE-TR-006-06"
+      ],
+      "images": [
+        {
+          "url": "chinatradi.png",
+          "alt": "China Supay Tradicional"
+        }
+      ],
+      "status": "Alquilado",
+      "rating": 4.6,
+      "totalRentals": 98
+    },
+    {
+      "id": "TR-007",
+      "code": "TR-007",
+      "name": "Cholita de Gala",
+      "category": "Cholita",
+      "description": "Pollera de fiesta con manta de seda y sombrero borsalino. Conjunto pensado para quienes representan la elegancia paceña.",
+      "rentalPrice": 210,
+      "deposit": 340,
+      "saleAvailable": true,
+      "salePrice": 2000,
+      "availableSizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "pieceIds": [
+        "PIE-TR-007-01",
+        "PIE-TR-007-02",
+        "PIE-TR-007-03",
+        "PIE-TR-007-04",
+        "PIE-TR-007-05",
+        "PIE-TR-007-06"
+      ],
+      "images": [
+        {
+          "url": "cholitagala.png",
+          "alt": "Cholita de Gala"
+        }
+      ],
+      "status": "Disponible",
+      "rating": 4.8,
+      "totalRentals": 71
+    },
+    {
+      "id": "TR-008",
+      "code": "TR-008",
+      "name": "Cholita Paceña",
+      "category": "Cholita",
+      "description": "Versión diaria de presentación con aguayo tejido y botines de cuero. Cómoda para jornadas largas de entrada.",
+      "rentalPrice": 170,
+      "deposit": 280,
+      "availableSizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "pieceIds": [
+        "PIE-TR-008-01",
+        "PIE-TR-008-02",
+        "PIE-TR-008-03",
+        "PIE-TR-008-04",
+        "PIE-TR-008-05",
+        "PIE-TR-008-06"
+      ],
+      "images": [
+        {
+          "url": "cholitapa.png",
+          "alt": "Cholita Paceña"
+        }
+      ],
+      "status": "Disponible",
+      "rating": 4.5,
+      "totalRentals": 63
+    },
+    {
+      "id": "TR-009",
+      "code": "TR-009",
+      "name": "Achachi Ceremonial",
+      "category": "Achachi",
+      "description": "Máscara tallada a mano y poncho de lana gruesa. Un personaje central en las comparsas de tradición andina.",
+      "rentalPrice": 160,
+      "deposit": 260,
+      "availableSizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "pieceIds": [
+        "PIE-TR-009-01",
+        "PIE-TR-009-02",
+        "PIE-TR-009-03",
+        "PIE-TR-009-04",
+        "PIE-TR-009-05",
+        "PIE-TR-009-06"
+      ],
+      "images": [
+        {
+          "url": "tr005-a.jpg",
+          "alt": "Achachi Ceremonial"
+        }
+      ],
+      "status": "Reparacion",
+      "rating": 4.4,
+      "totalRentals": 22
+    },
+    {
+      "id": "TR-010",
+      "code": "TR-010",
+      "name": "Infantil Caporal Mini",
+      "category": "Infantil",
+      "description": "Réplica a escala del traje de tropa, en telas suaves y ajuste elástico para los más pequeños del grupo.",
+      "rentalPrice": 90,
+      "deposit": 150,
+      "availableSizes": [
+        "XS",
+        "S"
+      ],
+      "pieceIds": [
+        "PIE-TR-010-01",
+        "PIE-TR-010-02",
+        "PIE-TR-010-03",
+        "PIE-TR-010-04"
+      ],
+      "images": [
+        {
+          "url": "tr006-a.jpg",
+          "alt": "Infantil Caporal Mini"
+        }
+      ],
+      "status": "Disponible",
+      "rating": 4.9,
+      "totalRentals": 54
+    },
+    {
+      "id": "TR-011",
+      "code": "TR-011",
+      "name": "Infantil China Supay Mini",
+      "category": "Infantil",
+      "description": "Pollera corta y blusa bordada, pensada para la comodidad de las bailarinas más jóvenes.",
+      "rentalPrice": 85,
+      "deposit": 140,
+      "availableSizes": [
+        "XS",
+        "S"
+      ],
+      "pieceIds": [
+        "PIE-TR-011-01",
+        "PIE-TR-011-02",
+        "PIE-TR-011-03",
+        "PIE-TR-011-04"
+      ],
+      "images": [
+        {
+          "url": "chinainf.png",
+          "alt": "Infantil China Supay Mini"
+        }
+      ],
+      "status": "Disponible",
+      "rating": 4.7,
+      "totalRentals": 41
+    },
+    {
+      "id": "TR-012",
+      "code": "TR-012",
+      "name": "Macho Caporal Plata",
+      "category": "Macho-Caporal",
+      "description": "Bordado en tonos plateados sobre base negra, para quienes buscan un contraste distinto al dorado clásico.",
+      "rentalPrice": 360,
+      "deposit": 520,
+      "saleAvailable": true,
+      "salePrice": 3300,
+      "availableSizes": [
+        "M",
+        "L"
+      ],
+      "pieceIds": [
+        "PIE-TR-012-01",
+        "PIE-TR-012-02",
+        "PIE-TR-012-03",
+        "PIE-TR-012-04",
+        "PIE-TR-012-05",
+        "PIE-TR-012-06"
+      ],
+      "images": [
+        {
+          "url": "capoplata.png",
+          "alt": "Macho Caporal Plata"
+        }
+      ],
+      "status": "Disponible",
+      "rating": 4.6,
+      "totalRentals": 18
+    }
+  ],
+  "pieces": [
+    {
+      "id": "PIE-TR-001-01",
+      "name": "Sombrero",
+      "costumeId": "TR-001",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-001-02",
+      "name": "Camisa",
+      "costumeId": "TR-001",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-001-03",
+      "name": "Faja",
+      "costumeId": "TR-001",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-001-04",
+      "name": "Pantalón",
+      "costumeId": "TR-001",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-001-05",
+      "name": "Botas",
+      "costumeId": "TR-001",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-001-06",
+      "name": "Cascabeles",
+      "costumeId": "TR-001",
+      "critical": false,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-002-01",
+      "name": "Sombrero",
+      "costumeId": "TR-002",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-002-02",
+      "name": "Camisa",
+      "costumeId": "TR-002",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-002-03",
+      "name": "Faja",
+      "costumeId": "TR-002",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-002-04",
+      "name": "Pantalón",
+      "costumeId": "TR-002",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-002-05",
+      "name": "Botas",
+      "costumeId": "TR-002",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-002-06",
+      "name": "Cascabeles",
+      "costumeId": "TR-002",
+      "critical": false,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-003-01",
+      "name": "Sombrero",
+      "costumeId": "TR-003",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-003-02",
+      "name": "Camisa",
+      "costumeId": "TR-003",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-003-03",
+      "name": "Faja",
+      "costumeId": "TR-003",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-003-04",
+      "name": "Pantalón",
+      "costumeId": "TR-003",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-003-05",
+      "name": "Botas",
+      "costumeId": "TR-003",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-003-06",
+      "name": "Cascabeles",
+      "costumeId": "TR-003",
+      "critical": false,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-004-01",
+      "name": "Sombrero",
+      "costumeId": "TR-004",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-004-02",
+      "name": "Camisa",
+      "costumeId": "TR-004",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-004-03",
+      "name": "Faja",
+      "costumeId": "TR-004",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-004-04",
+      "name": "Pantalón",
+      "costumeId": "TR-004",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-004-05",
+      "name": "Botas",
+      "costumeId": "TR-004",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-004-06",
+      "name": "Cascabeles",
+      "costumeId": "TR-004",
+      "critical": false,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-005-01",
+      "name": "Sombrero",
+      "costumeId": "TR-005",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-005-02",
+      "name": "Blusa",
+      "costumeId": "TR-005",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-005-03",
+      "name": "Pollera",
+      "costumeId": "TR-005",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-005-04",
+      "name": "Enaguas",
+      "costumeId": "TR-005",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-005-05",
+      "name": "Botas",
+      "costumeId": "TR-005",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-005-06",
+      "name": "Pañuelo",
+      "costumeId": "TR-005",
+      "critical": false,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-006-01",
+      "name": "Sombrero",
+      "costumeId": "TR-006",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-006-02",
+      "name": "Blusa",
+      "costumeId": "TR-006",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-006-03",
+      "name": "Pollera",
+      "costumeId": "TR-006",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-006-04",
+      "name": "Enaguas",
+      "costumeId": "TR-006",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-006-05",
+      "name": "Botas",
+      "costumeId": "TR-006",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-006-06",
+      "name": "Pañuelo",
+      "costumeId": "TR-006",
+      "critical": false,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-007-01",
+      "name": "Sombrero Borsalino",
+      "costumeId": "TR-007",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-007-02",
+      "name": "Manta",
+      "costumeId": "TR-007",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-007-03",
+      "name": "Pollera",
+      "costumeId": "TR-007",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-007-04",
+      "name": "Blusa",
+      "costumeId": "TR-007",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-007-05",
+      "name": "Botines",
+      "costumeId": "TR-007",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-007-06",
+      "name": "Aguayo",
+      "costumeId": "TR-007",
+      "critical": false,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-008-01",
+      "name": "Sombrero Borsalino",
+      "costumeId": "TR-008",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-008-02",
+      "name": "Manta",
+      "costumeId": "TR-008",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-008-03",
+      "name": "Pollera",
+      "costumeId": "TR-008",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-008-04",
+      "name": "Blusa",
+      "costumeId": "TR-008",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-008-05",
+      "name": "Botines",
+      "costumeId": "TR-008",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-008-06",
+      "name": "Aguayo",
+      "costumeId": "TR-008",
+      "critical": false,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-009-01",
+      "name": "Máscara",
+      "costumeId": "TR-009",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-009-02",
+      "name": "Poncho",
+      "costumeId": "TR-009",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-009-03",
+      "name": "Sombrero",
+      "costumeId": "TR-009",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-009-04",
+      "name": "Bastón",
+      "costumeId": "TR-009",
+      "critical": false,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-009-05",
+      "name": "Pantalón",
+      "costumeId": "TR-009",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-009-06",
+      "name": "Botas",
+      "costumeId": "TR-009",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-010-01",
+      "name": "Sombrero",
+      "costumeId": "TR-010",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-010-02",
+      "name": "Camisa / Blusa",
+      "costumeId": "TR-010",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-010-03",
+      "name": "Pantalón / Pollera",
+      "costumeId": "TR-010",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-010-04",
+      "name": "Botas",
+      "costumeId": "TR-010",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-011-01",
+      "name": "Sombrero",
+      "costumeId": "TR-011",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-011-02",
+      "name": "Camisa / Blusa",
+      "costumeId": "TR-011",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-011-03",
+      "name": "Pantalón / Pollera",
+      "costumeId": "TR-011",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-011-04",
+      "name": "Botas",
+      "costumeId": "TR-011",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-012-01",
+      "name": "Sombrero",
+      "costumeId": "TR-012",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-012-02",
+      "name": "Camisa",
+      "costumeId": "TR-012",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-012-03",
+      "name": "Faja",
+      "costumeId": "TR-012",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-012-04",
+      "name": "Pantalón",
+      "costumeId": "TR-012",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-012-05",
+      "name": "Botas",
+      "costumeId": "TR-012",
+      "critical": true,
+      "status": "Disponible"
+    },
+    {
+      "id": "PIE-TR-012-06",
+      "name": "Cascabeles",
+      "costumeId": "TR-012",
+      "critical": false,
+      "status": "Disponible"
+    }
+  ],
+  "clients": [
+    {
+      "id": "CLI-001",
+      "name": "María López",
+      "phone": "+591 700 12345",
+      "email": "maria.lopez@example.com",
+      "documentId": "5551234 LP",
+      "totalRentals": 6,
+      "activeReservations": 1,
+      "status": "Activo",
+      "since": "2024-03-12"
+    },
+    {
+      "id": "CLI-002",
+      "name": "Jorge Quispe",
+      "phone": "+591 700 22981",
+      "email": "jorge.quispe@example.com",
+      "documentId": "4432109 LP",
+      "totalRentals": 3,
+      "activeReservations": 1,
+      "status": "Activo",
+      "since": "2025-01-08"
+    },
+    {
+      "id": "CLI-003",
+      "name": "Comparsa Los Caporales del Sur",
+      "phone": "+591 700 55123",
+      "email": "contacto@caporalesdelsur.org",
+      "documentId": "NIT 887766011",
+      "totalRentals": 24,
+      "activeReservations": 3,
+      "status": "Activo",
+      "since": "2022-06-01"
+    },
+    {
+      "id": "CLI-004",
+      "name": "Andrea Fernández",
+      "phone": "+591 700 88213",
+      "email": "andrea.fernandez@example.com",
+      "documentId": "6678321 LP",
+      "totalRentals": 1,
+      "activeReservations": 0,
+      "status": "Nuevo",
+      "since": "2026-08-30"
+    },
+    {
+      "id": "CLI-005",
+      "name": "Ricardo Mamani",
+      "phone": "+591 700 90456",
+      "email": "ricardo.mamani@example.com",
+      "documentId": "3321098 LP",
+      "totalRentals": 5,
+      "activeReservations": 0,
+      "status": "Moroso",
+      "since": "2023-11-20"
+    },
+    {
+      "id": "CLI-006",
+      "name": "Fraternidad Illimani Dorado",
+      "phone": "+591 700 33771",
+      "email": "admin@illimanidorado.org",
+      "documentId": "NIT 990112233",
+      "totalRentals": 40,
+      "activeReservations": 5,
+      "status": "Activo",
+      "since": "2021-05-15"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "RES-001",
+      "code": "SOL-2026-00118",
+      "costumeId": "TR-003",
+      "clientId": "CLI-001",
+      "size": "L",
+      "startDate": "2026-09-18T10:00:00",
+      "endDate": "2026-09-20T18:00:00",
+      "status": "Confirmada",
+      "rentalAmount": 350,
+      "depositAmount": 500,
+      "advanceAmount": 175,
+      "totalAmount": 850,
+      "depositStatus": "Registrado",
+      "createdAt": "2026-09-05T09:15:00"
+    },
+    {
+      "id": "RES-002",
+      "code": "SOL-2026-00119",
+      "costumeId": "TR-006",
+      "clientId": "CLI-002",
+      "size": "M",
+      "startDate": "2026-09-12T09:00:00",
+      "endDate": "2026-09-14T19:00:00",
+      "status": "EnAlquiler",
+      "rentalAmount": 190,
+      "depositAmount": 300,
+      "advanceAmount": 95,
+      "totalAmount": 490,
+      "depositStatus": "Registrado",
+      "createdAt": "2026-08-30T14:20:00"
+    },
+    {
+      "id": "RES-003",
+      "code": "SOL-2026-00120",
+      "costumeId": "TR-005",
+      "clientId": "CLI-003",
+      "size": "M",
+      "startDate": "2026-09-12T08:00:00",
+      "endDate": "2026-09-13T20:00:00",
+      "status": "Entregada",
+      "rentalAmount": 200,
+      "depositAmount": 320,
+      "advanceAmount": 100,
+      "totalAmount": 520,
+      "depositStatus": "Registrado",
+      "createdAt": "2026-09-01T11:00:00"
+    },
+    {
+      "id": "RES-004",
+      "code": "SOL-2026-00121",
+      "costumeId": "TR-001",
+      "clientId": "CLI-006",
+      "size": "M",
+      "startDate": "2026-09-25T10:00:00",
+      "endDate": "2026-09-27T18:00:00",
+      "status": "Confirmada",
+      "rentalAmount": 180,
+      "depositAmount": 300,
+      "advanceAmount": 90,
+      "totalAmount": 480,
+      "depositStatus": "Registrado",
+      "createdAt": "2026-09-08T16:40:00"
+    },
+    {
+      "id": "RES-005",
+      "code": "SOL-2026-00122",
+      "costumeId": "TR-007",
+      "clientId": "CLI-006",
+      "size": "S",
+      "startDate": "2026-09-19T10:00:00",
+      "endDate": "2026-09-21T18:00:00",
+      "status": "Pendiente",
+      "rentalAmount": 210,
+      "depositAmount": 340,
+      "advanceAmount": 0,
+      "totalAmount": 550,
+      "depositStatus": "Pendiente",
+      "createdAt": "2026-09-10T10:05:00"
+    },
+    {
+      "id": "RES-006",
+      "code": "SOL-2026-00123",
+      "costumeId": "TR-002",
+      "clientId": "CLI-004",
+      "size": "L",
+      "startDate": "2026-09-12T07:00:00",
+      "endDate": "2026-09-12T22:00:00",
+      "status": "Devuelta",
+      "rentalAmount": 220,
+      "depositAmount": 350,
+      "advanceAmount": 110,
+      "totalAmount": 570,
+      "depositStatus": "Devuelto",
+      "createdAt": "2026-08-25T12:00:00"
+    },
+    {
+      "id": "RES-007",
+      "code": "SOL-2026-00124",
+      "costumeId": "TR-005",
+      "clientId": "CLI-001",
+      "size": "M",
+      "startDate": "2026-09-18T10:00:00",
+      "endDate": "2026-09-20T18:00:00",
+      "status": "Confirmada",
+      "rentalAmount": 200,
+      "depositAmount": 320,
+      "advanceAmount": 90,
+      "totalAmount": 480,
+      "depositStatus": "Registrado",
+      "createdAt": "2026-09-09T18:00:00"
+    },
+    {
+      "id": "RES-008",
+      "code": "SOL-2026-00125",
+      "costumeId": "TR-004",
+      "clientId": "CLI-006",
+      "size": "L",
+      "startDate": "2026-10-02T10:00:00",
+      "endDate": "2026-10-04T18:00:00",
+      "status": "Pendiente",
+      "rentalAmount": 380,
+      "depositAmount": 550,
+      "advanceAmount": 0,
+      "totalAmount": 930,
+      "depositStatus": "Pendiente",
+      "createdAt": "2026-09-11T09:00:00"
+    }
+  ],
+  "rentals": [
+    {
+      "id": "ALQ-001",
+      "code": "ALQ-001",
+      "reservationId": "RES-002",
+      "clientId": "CLI-002",
+      "costumeId": "TR-006",
+      "size": "M",
+      "pickupAt": "2026-09-12T09:00:00",
+      "returnDueAt": "2026-09-14T19:00:00",
+      "status": "EnAlquiler"
+    },
+    {
+      "id": "ALQ-002",
+      "code": "ALQ-002",
+      "reservationId": "RES-003",
+      "clientId": "CLI-003",
+      "costumeId": "TR-005",
+      "size": "M",
+      "pickupAt": "2026-09-12T08:10:00",
+      "returnDueAt": "2026-09-13T20:00:00",
+      "status": "Entregado"
+    },
+    {
+      "id": "ALQ-003",
+      "code": "ALQ-003",
+      "reservationId": "RES-006",
+      "clientId": "CLI-004",
+      "costumeId": "TR-002",
+      "size": "L",
+      "pickupAt": "2026-09-12T07:05:00",
+      "returnDueAt": "2026-09-12T22:00:00",
+      "status": "Devuelto"
+    },
+    {
+      "id": "ALQ-004",
+      "code": "ALQ-004",
+      "reservationId": "RES-001",
+      "clientId": "CLI-001",
+      "costumeId": "TR-003",
+      "size": "L",
+      "pickupAt": "2026-09-18T10:00:00",
+      "returnDueAt": "2026-09-20T18:00:00",
+      "status": "Preparando"
+    },
+    {
+      "id": "ALQ-005",
+      "code": "ALQ-005",
+      "reservationId": "RES-004",
+      "clientId": "CLI-006",
+      "costumeId": "TR-001",
+      "size": "M",
+      "pickupAt": "2026-09-08T10:00:00",
+      "returnDueAt": "2026-09-10T18:00:00",
+      "status": "Vencido"
+    }
+  ],
+  "returns": [
+    {
+      "id": "DEV-001",
+      "code": "DEV-001",
+      "rentalId": "ALQ-003",
+      "returnedAt": "2026-09-12T21:40:00",
+      "condition": "Completa",
+      "missingPieceIds": [],
+      "damageNotes": "",
+      "lateHours": 0,
+      "lateFee": 0,
+      "missingFee": 0,
+      "totalFee": 0,
+      "observations": "Traje devuelto en perfecto estado, dentro del horario acordado."
+    },
+    {
+      "id": "DEV-002",
+      "code": "DEV-002",
+      "rentalId": "ALQ-005",
+      "returnedAt": "2026-09-11T06:00:00",
+      "condition": "ConRetraso",
+      "missingPieceIds": [
+        "PIE-TR-001-06"
+      ],
+      "damageNotes": "",
+      "lateHours": 12,
+      "lateFee": 20,
+      "missingFee": 80,
+      "totalFee": 100,
+      "observations": "Devolución con 12 horas de retraso. Cascabeles no fueron devueltos."
+    }
+  ],
+  "payments": [
+    {
+      "id": "PAG-001",
+      "code": "PAG-001",
+      "reservationId": "RES-001",
+      "clientId": "CLI-001",
+      "concept": "Anticipo de reserva",
+      "amount": 175,
+      "method": "QR",
+      "status": "Pagado",
+      "date": "2026-09-05T09:20:00"
+    },
+    {
+      "id": "PAG-002",
+      "code": "PAG-002",
+      "reservationId": "RES-002",
+      "clientId": "CLI-002",
+      "concept": "Anticipo de reserva",
+      "amount": 95,
+      "method": "Efectivo",
+      "status": "Pagado",
+      "date": "2026-08-30T14:25:00"
+    },
+    {
+      "id": "PAG-003",
+      "code": "PAG-003",
+      "reservationId": "RES-002",
+      "clientId": "CLI-002",
+      "concept": "Saldo restante",
+      "amount": 395,
+      "method": "Transferencia",
+      "status": "Pendiente",
+      "date": "2026-09-14T00:00:00"
+    },
+    {
+      "id": "PAG-004",
+      "code": "PAG-004",
+      "reservationId": "RES-003",
+      "clientId": "CLI-003",
+      "concept": "Pago completo",
+      "amount": 520,
+      "method": "Transferencia",
+      "status": "Pagado",
+      "date": "2026-09-01T11:10:00"
+    },
+    {
+      "id": "PAG-005",
+      "code": "PAG-005",
+      "reservationId": "RES-006",
+      "clientId": "CLI-004",
+      "concept": "Devolución de depósito",
+      "amount": 350,
+      "method": "Transferencia",
+      "status": "Reembolsado",
+      "date": "2026-09-12T22:30:00"
+    },
+    {
+      "id": "PAG-006",
+      "code": "PAG-006",
+      "reservationId": "RES-005",
+      "clientId": "CLI-006",
+      "concept": "Anticipo de reserva",
+      "amount": 165,
+      "method": "QR",
+      "status": "Parcial",
+      "date": "2026-09-10T10:10:00"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+# SOLIVER completo con un solo comando:   docker compose up --build
+# Frontend: http://localhost:8080      API: http://localhost:8080/api      Swagger: http://localhost:8080/api/docs
+# Requiere un archivo .env (copia .env.example y define JWT_SECRET).
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DB_USER:-soliver}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Define DB_PASSWORD en el archivo .env}
+      POSTGRES_DB: ${DB_NAME:-soliver}
+    volumes:
+      - soliver-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_USER: ${DB_USER:-soliver}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: ${DB_NAME:-soliver}
+      DB_SYNC: "true"
+      JWT_SECRET: ${JWT_SECRET:?Define JWT_SECRET (mínimo 32 caracteres) en el archivo .env}
+      JWT_EXPIRES_IN: 8h
+      LOGIN_MAX_ATTEMPTS: 3
+      LOGIN_LOCK_SECONDS: ${LOGIN_LOCK_SECONDS:-60}
+      EXPOSE_RESET_CODE: ${EXPOSE_RESET_CODE:-true}
+      SEED_DEMO_DATA: ${SEED_DEMO_DATA:-true}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-Morenada#2026}
+      EMPLOYEE_PASSWORD: ${EMPLOYEE_PASSWORD:-Tinku@2026!}
+      TRUST_PROXY_HOPS: 1
+      CORS_ORIGINS: http://localhost:8080
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: /api
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "8081:80"
+
+volumes:
+  soliver-db:

@@ -1,0 +1,24 @@
+# Configuración NO secreta de la API.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: soliver-config
+  namespace: soliver
+data:
+  NODE_ENV: "production"
+  PORT: "3000"
+  DB_HOST: "postgres"
+  DB_PORT: "5432"
+  DB_USER: "soliver"
+  DB_NAME: "soliver"
+  DB_SYNC: "true"
+  JWT_EXPIRES_IN: "8h"
+  LOGIN_MAX_ATTEMPTS: "3"
+  LOGIN_LOCK_SECONDS: "60"
+  RESET_CODE_MINUTES: "10"
+  # Sin servidor de correo, la API devuelve el código de recuperación (solo demostración).
+  EXPOSE_RESET_CODE: "true"
+  SEED_DEMO_DATA: "true"
+  # Un proxy de confianza delante de la API (el ingress): la IP del log no se puede falsificar.
+  TRUST_PROXY_HOPS: "1"
+  CORS_ORIGINS: "http://soliver.local"

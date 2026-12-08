@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM"],
+    "outDir": "../dist-tests",
+    "rootDir": "..",
+    "strict": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "types": [],
+    "paths": { "@/*": ["../src/*"] }
+  },
+  "files": ["./assistant.spec.ts", "./node-shim.d.ts"]
+}
