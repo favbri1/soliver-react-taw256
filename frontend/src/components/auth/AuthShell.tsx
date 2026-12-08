@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import logo from '@/assets/logo.png'
+import fondologin from '@/assets/fondologin.png'
 
 interface Props {
   title?: string
@@ -20,11 +21,11 @@ export default function AuthShell({ title = 'SOLIVER', subtitle = 'Alquiler y Ve
       */}
       <div className="relative hidden overflow-hidden bg-ink-900 lg:sticky lg:top-0 lg:block lg:h-screen">
         <img
-          src="https://picsum.photos/seed/soliver-login/1200/1600"
+          src={fondologin}
           alt="Trajes de Caporal SOLIVER"
-          className="absolute inset-0 h-full w-full object-cover opacity-70"
+          className="absolute inset-0 h-full w-full object-cover opacity-80"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-ink-900/60 via-ink-900/70 to-ink-900/60" />
+       <div className="absolute inset-0 bg-gradient-to-t from-ink-900/60 via-ink-900/25 to-transparent" />
         {/* Bloque de texto centrado en el panel (horizontal y verticalmente) */}
         <div className="absolute inset-0 flex items-center justify-center px-12 xl:px-20">
           <div className="max-w-md text-center text-white">
